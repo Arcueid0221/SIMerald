@@ -5,7 +5,7 @@
   "compatibility_date": "2026-08-01",
   "workers_dev": false,
   "preview_urls": false,
-  "routes": [{ "pattern": "sim.arcueidblog.top", "custom_domain": true }],
+  "routes": [{ "pattern": "sim.arcueidlwl.com", "custom_domain": true }],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
